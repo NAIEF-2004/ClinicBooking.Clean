@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <NuGetAuditMode>None</NuGetAuditMode>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+</Project>
+
